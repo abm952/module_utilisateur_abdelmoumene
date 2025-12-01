@@ -229,7 +229,7 @@ def main():
     while True:
         print("============ MENU PRINCIPAL ============")
         print("1 - Gestion utilisateurs")
-        print(_"2 - Gestion notes")
+        print("2 - Gestion notes")
         print("3 - Quitter")
 
         choix = input("Votre choix : ")
